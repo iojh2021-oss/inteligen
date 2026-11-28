@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-11-28T13:07:46.137299+00:00",
+  "updated_at": "2026-11-28T21:55:44.339785+00:00",
   "worlds": {
     "creativity": {
-      "runs": 57,
+      "runs": 58,
       "success_rate": 1.0,
-      "avg_latency_ms": 404948,
-      "avg_output_chars": 3453
+      "avg_latency_ms": 403289,
+      "avg_output_chars": 3449
     },
     "knowledge": {
-      "runs": 57,
+      "runs": 58,
       "success_rate": 1.0,
-      "avg_latency_ms": 95170,
-      "avg_output_chars": 2988
+      "avg_latency_ms": 95051,
+      "avg_output_chars": 2995
     },
     "learning": {
-      "runs": 57,
+      "runs": 58,
       "success_rate": 1.0,
-      "avg_latency_ms": 209891,
+      "avg_latency_ms": 209362,
       "avg_output_chars": 4336
     },
     "reasoning": {
-      "runs": 57,
-      "success_rate": 0.965,
-      "avg_latency_ms": 213594,
-      "avg_output_chars": 3374
+      "runs": 58,
+      "success_rate": 0.966,
+      "avg_latency_ms": 212935,
+      "avg_output_chars": 3370
     },
     "science": {
-      "runs": 57,
+      "runs": 58,
       "success_rate": 1.0,
-      "avg_latency_ms": 301944,
-      "avg_output_chars": 3147
+      "avg_latency_ms": 300856,
+      "avg_output_chars": 3140
     }
   },
-  "memory_items": 346,
+  "memory_items": 352,
   "memory": {
-    "total": 346,
+    "total": 352,
     "by_world": {
-      "central": 59,
-      "creativity": 57,
-      "knowledge": 57,
-      "learning": 59,
-      "reasoning": 57,
-      "science": 57
+      "central": 60,
+      "creativity": 58,
+      "knowledge": 58,
+      "learning": 60,
+      "reasoning": 58,
+      "science": 58
     },
     "by_kind": {
       "decision": 2,
-      "experience": 340,
+      "experience": 346,
       "experiment": 2,
       "failure": 2
     }
@@ -53,7 +53,7 @@
   "config_version": 1,
   "evaluation": {
     "rubric_version": 1,
-    "overall_score": 65,
+    "overall_score": 90,
     "evaluated_worlds": 5,
     "scope": "deterministic text-coverage signals; human review still required"
   },

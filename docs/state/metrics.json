@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-11-29T13:36:42.347077+00:00",
+  "updated_at": "2026-11-29T22:01:06.770337+00:00",
   "worlds": {
     "creativity": {
-      "runs": 60,
+      "runs": 61,
       "success_rate": 1.0,
-      "avg_latency_ms": 403451,
-      "avg_output_chars": 3443
+      "avg_latency_ms": 403593,
+      "avg_output_chars": 3451
     },
     "knowledge": {
-      "runs": 60,
+      "runs": 61,
       "success_rate": 1.0,
-      "avg_latency_ms": 94697,
-      "avg_output_chars": 2996
+      "avg_latency_ms": 94522,
+      "avg_output_chars": 2993
     },
     "learning": {
-      "runs": 60,
+      "runs": 61,
       "success_rate": 1.0,
-      "avg_latency_ms": 209359,
-      "avg_output_chars": 4328
+      "avg_latency_ms": 210336,
+      "avg_output_chars": 4340
     },
     "reasoning": {
-      "runs": 60,
+      "runs": 61,
       "success_rate": 0.967,
-      "avg_latency_ms": 212155,
-      "avg_output_chars": 3377
+      "avg_latency_ms": 211949,
+      "avg_output_chars": 3387
     },
     "science": {
-      "runs": 60,
+      "runs": 61,
       "success_rate": 1.0,
-      "avg_latency_ms": 300655,
-      "avg_output_chars": 3141
+      "avg_latency_ms": 300730,
+      "avg_output_chars": 3143
     }
   },
-  "memory_items": 364,
+  "memory_items": 372,
   "memory": {
-    "total": 364,
+    "total": 372,
     "by_world": {
-      "central": 62,
-      "creativity": 60,
-      "knowledge": 60,
-      "learning": 62,
-      "reasoning": 60,
-      "science": 60
+      "central": 64,
+      "creativity": 61,
+      "knowledge": 61,
+      "learning": 64,
+      "reasoning": 61,
+      "science": 61
     },
     "by_kind": {
-      "decision": 2,
-      "experience": 358,
-      "experiment": 2,
+      "decision": 3,
+      "experience": 364,
+      "experiment": 3,
       "failure": 2
     }
   },
   "config_version": 1,
   "evaluation": {
     "rubric_version": 1,
-    "overall_score": 85,
+    "overall_score": 80,
     "evaluated_worlds": 5,
     "scope": "deterministic text-coverage signals; human review still required"
   },

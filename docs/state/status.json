@@ -1,49 +1,50 @@
 {
   "schema_version": 1,
-  "cycles_total": 57,
-  "cycles_complete": 55,
+  "cycles_total": 58,
+  "cycles_complete": 56,
   "cycles_partial": 2,
   "cycles_failed": 0,
   "cadence_hours": 2,
-  "last_run_at": "2026-11-29T03:13:45.526763+00:00",
-  "last_complete_at": "2026-11-29T03:13:45.526763+00:00",
-  "last_request_id": "5bec47fefd78",
+  "last_run_at": "2026-11-29T13:36:42.347077+00:00",
+  "last_complete_at": "2026-11-29T13:36:42.347077+00:00",
+  "last_request_id": "66129e8e6bcd",
   "last_error": null,
   "per_world": {
     "knowledge": {
-      "runs": 57,
-      "ok": 57,
+      "runs": 58,
+      "ok": 58,
       "fail": 0,
-      "last_ok_at": "2026-11-29T03:13:45.526763+00:00",
-      "last_score": 75,
+      "last_ok_at": "2026-11-29T13:36:42.347077+00:00",
+      "last_score": 50,
       "best_score": 100,
       "last_missing": [
-        "concepts"
+        "concepts",
+        "fact_vs_assumption"
       ]
     },
     "reasoning": {
-      "runs": 57,
-      "ok": 55,
+      "runs": 58,
+      "ok": 56,
       "fail": 2,
-      "last_ok_at": "2026-11-29T03:13:45.526763+00:00",
+      "last_ok_at": "2026-11-29T13:36:42.347077+00:00",
       "last_score": 100,
       "best_score": 100,
       "last_missing": []
     },
     "science": {
-      "runs": 57,
-      "ok": 57,
+      "runs": 58,
+      "ok": 58,
       "fail": 0,
-      "last_ok_at": "2026-11-29T03:13:45.526763+00:00",
+      "last_ok_at": "2026-11-29T13:36:42.347077+00:00",
       "last_score": 100,
       "best_score": 100,
       "last_missing": []
     },
     "creativity": {
-      "runs": 57,
-      "ok": 57,
+      "runs": 58,
+      "ok": 58,
       "fail": 0,
-      "last_ok_at": "2026-11-29T03:13:45.526763+00:00",
+      "last_ok_at": "2026-11-29T13:36:42.347077+00:00",
       "last_score": 75,
       "best_score": 100,
       "last_missing": [
@@ -51,15 +52,13 @@
       ]
     },
     "learning": {
-      "runs": 57,
-      "ok": 57,
+      "runs": 58,
+      "ok": 58,
       "fail": 0,
-      "last_ok_at": "2026-11-29T03:13:45.526763+00:00",
-      "last_score": 75,
+      "last_ok_at": "2026-11-29T13:36:42.347077+00:00",
+      "last_score": 100,
       "best_score": 100,
-      "last_missing": [
-        "improvement"
-      ]
+      "last_missing": []
     }
   }
 }

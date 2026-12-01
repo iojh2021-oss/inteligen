@@ -17,8 +17,8 @@
         "evidence_limits": true
       },
       "missing": [],
-      "output_chars": 2617,
-      "output_words": 341,
+      "output_chars": 2014,
+      "output_words": 260,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "reasoning": {
@@ -34,8 +34,8 @@
         "conclusion": true
       },
       "missing": [],
-      "output_chars": 3193,
-      "output_words": 399,
+      "output_chars": 3518,
+      "output_words": 417,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "science": {
@@ -51,8 +51,8 @@
         "limitations": true
       },
       "missing": [],
-      "output_chars": 4396,
-      "output_words": 547,
+      "output_chars": 3700,
+      "output_words": 494,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "creativity": {
@@ -64,14 +64,14 @@
       "checks": {
         "multiple_ideas": true,
         "tradeoffs": true,
-        "original_combination": false,
-        "practicality": true
+        "original_combination": true,
+        "practicality": false
       },
       "missing": [
-        "original_combination"
+        "practicality"
       ],
-      "output_chars": 3981,
-      "output_words": 508,
+      "output_chars": 3379,
+      "output_words": 394,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "learning": {
@@ -87,8 +87,8 @@
         "improvement": true
       },
       "missing": [],
-      "output_chars": 3704,
-      "output_words": 453,
+      "output_chars": 4009,
+      "output_words": 485,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     }
   }

@@ -2230,5 +2230,42 @@
     "missing": []
    }
   }
+ },
+ {
+  "timestamp": "2026-12-03T07:29:43.658594+00:00",
+  "request_id": "e58836c08694",
+  "config_version": 1,
+  "model": "qwen3:1.7b",
+  "overall_score": 75,
+  "worlds": {
+   "knowledge": {
+    "score": 75,
+    "missing": [
+     "evidence_limits"
+    ]
+   },
+   "reasoning": {
+    "score": 100,
+    "missing": []
+   },
+   "science": {
+    "score": 100,
+    "missing": []
+   },
+   "creativity": {
+    "score": 50,
+    "missing": [
+     "multiple_ideas",
+     "practicality"
+    ]
+   },
+   "learning": {
+    "score": 50,
+    "missing": [
+     "identified_gap",
+     "improvement"
+    ]
+   }
+  }
  }
 ]

@@ -1,61 +1,62 @@
 {
   "schema_version": 1,
-  "cycles_total": 64,
-  "cycles_complete": 62,
+  "cycles_total": 65,
+  "cycles_complete": 63,
   "cycles_partial": 2,
   "cycles_failed": 0,
   "cadence_hours": 2,
-  "last_run_at": "2026-12-03T07:29:43.658594+00:00",
-  "last_complete_at": "2026-12-03T07:29:43.658594+00:00",
-  "last_request_id": "e58836c08694",
+  "last_run_at": "2026-12-04T07:04:54.626320+00:00",
+  "last_complete_at": "2026-12-04T07:04:54.626320+00:00",
+  "last_request_id": "b0dfd1b91684",
   "last_error": null,
   "per_world": {
     "knowledge": {
-      "runs": 64,
-      "ok": 64,
+      "runs": 65,
+      "ok": 65,
       "fail": 0,
-      "last_ok_at": "2026-12-03T07:29:43.658594+00:00",
-      "last_score": 75,
+      "last_ok_at": "2026-12-04T07:04:54.626320+00:00",
+      "last_score": 25,
       "best_score": 100,
       "last_missing": [
+        "concepts",
+        "fact_vs_assumption",
         "evidence_limits"
       ]
     },
     "reasoning": {
-      "runs": 64,
-      "ok": 62,
+      "runs": 65,
+      "ok": 63,
       "fail": 2,
-      "last_ok_at": "2026-12-03T07:29:43.658594+00:00",
+      "last_ok_at": "2026-12-04T07:04:54.626320+00:00",
       "last_score": 100,
       "best_score": 100,
       "last_missing": []
     },
     "science": {
-      "runs": 64,
-      "ok": 64,
+      "runs": 65,
+      "ok": 65,
       "fail": 0,
-      "last_ok_at": "2026-12-03T07:29:43.658594+00:00",
+      "last_ok_at": "2026-12-04T07:04:54.626320+00:00",
       "last_score": 100,
       "best_score": 100,
       "last_missing": []
     },
     "creativity": {
-      "runs": 64,
-      "ok": 64,
+      "runs": 65,
+      "ok": 65,
       "fail": 0,
-      "last_ok_at": "2026-12-03T07:29:43.658594+00:00",
-      "last_score": 50,
+      "last_ok_at": "2026-12-04T07:04:54.626320+00:00",
+      "last_score": 75,
       "best_score": 100,
       "last_missing": [
-        "multiple_ideas",
-        "practicality"
+        "multiple_ideas"
       ]
     },
     "learning": {
-      "runs": 64,
-      "ok": 64,
+      "runs": 65,
+      "ok": 65,
       "fail": 0,
-      "last_ok_at": "2026-12-03T07:29:43.658594+00:00",
+      "last_ok_at": "2026-12-04T07:04:54.626320+00:00",
       "last_score": 50,
       "best_score": 100,
       "last_missing": [

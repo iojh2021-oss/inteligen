@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-05T01:15:24.335361+00:00",
+  "updated_at": "2026-12-05T10:46:44.081769+00:00",
   "worlds": {
     "creativity": {
-      "runs": 69,
+      "runs": 70,
       "success_rate": 1.0,
-      "avg_latency_ms": 408532,
-      "avg_output_chars": 3487
+      "avg_latency_ms": 405486,
+      "avg_output_chars": 3486
     },
     "knowledge": {
-      "runs": 69,
+      "runs": 70,
       "success_rate": 1.0,
-      "avg_latency_ms": 95790,
-      "avg_output_chars": 2996
+      "avg_latency_ms": 95076,
+      "avg_output_chars": 2994
     },
     "learning": {
-      "runs": 69,
+      "runs": 70,
       "success_rate": 1.0,
-      "avg_latency_ms": 212341,
-      "avg_output_chars": 4364
+      "avg_latency_ms": 210963,
+      "avg_output_chars": 4372
     },
     "reasoning": {
-      "runs": 69,
+      "runs": 70,
       "success_rate": 0.971,
-      "avg_latency_ms": 212185,
-      "avg_output_chars": 3410
+      "avg_latency_ms": 210508,
+      "avg_output_chars": 3398
     },
     "science": {
-      "runs": 69,
+      "runs": 70,
       "success_rate": 1.0,
-      "avg_latency_ms": 304168,
-      "avg_output_chars": 3188
+      "avg_latency_ms": 301938,
+      "avg_output_chars": 3191
     }
   },
-  "memory_items": 420,
+  "memory_items": 426,
   "memory": {
-    "total": 420,
+    "total": 426,
     "by_world": {
-      "central": 72,
-      "creativity": 69,
-      "knowledge": 69,
-      "learning": 72,
-      "reasoning": 69,
-      "science": 69
+      "central": 73,
+      "creativity": 70,
+      "knowledge": 70,
+      "learning": 73,
+      "reasoning": 70,
+      "science": 70
     },
     "by_kind": {
       "decision": 3,
-      "experience": 412,
+      "experience": 418,
       "experiment": 3,
       "failure": 2
     }
@@ -53,7 +53,7 @@
   "config_version": 1,
   "evaluation": {
     "rubric_version": 1,
-    "overall_score": 100,
+    "overall_score": 85,
     "evaluated_worlds": 5,
     "scope": "deterministic text-coverage signals; human review still required"
   },

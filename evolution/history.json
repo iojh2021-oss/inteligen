@@ -2403,5 +2403,48 @@
     "missing": []
    }
   }
+ },
+ {
+  "timestamp": "2026-12-05T20:38:18.818222+00:00",
+  "request_id": "e3055d3852f5",
+  "config_version": 1,
+  "model": "qwen3:1.7b",
+  "overall_score": 50,
+  "worlds": {
+   "knowledge": {
+    "score": 0,
+    "missing": [
+     "concepts",
+     "fact_vs_assumption",
+     "uncertainty",
+     "evidence_limits"
+    ]
+   },
+   "reasoning": {
+    "score": 0,
+    "missing": [
+     "ordered_steps",
+     "assumptions",
+     "countercheck",
+     "conclusion"
+    ]
+   },
+   "science": {
+    "score": 100,
+    "missing": []
+   },
+   "creativity": {
+    "score": 75,
+    "missing": [
+     "original_combination"
+    ]
+   },
+   "learning": {
+    "score": 75,
+    "missing": [
+     "identified_gap"
+    ]
+   }
+  }
  }
 ]

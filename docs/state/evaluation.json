@@ -1,26 +1,28 @@
 {
   "rubric_version": 1,
   "scope": "deterministic text-coverage signals; human review still required",
-  "overall_score": 85,
+  "overall_score": 75,
   "evaluated_worlds": 5,
   "worlds": {
     "knowledge": {
       "status": "evaluated",
       "world": "knowledge",
-      "score": 75,
-      "passed": 3,
+      "score": 25,
+      "passed": 1,
       "total": 4,
       "checks": {
         "concepts": false,
         "fact_vs_assumption": true,
-        "uncertainty": true,
-        "evidence_limits": true
+        "uncertainty": false,
+        "evidence_limits": false
       },
       "missing": [
-        "concepts"
+        "concepts",
+        "uncertainty",
+        "evidence_limits"
       ],
-      "output_chars": 2947,
-      "output_words": 368,
+      "output_chars": 2145,
+      "output_words": 258,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "reasoning": {
@@ -36,8 +38,8 @@
         "conclusion": true
       },
       "missing": [],
-      "output_chars": 4569,
-      "output_words": 576,
+      "output_chars": 3274,
+      "output_words": 463,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "science": {
@@ -53,8 +55,8 @@
         "limitations": true
       },
       "missing": [],
-      "output_chars": 2276,
-      "output_words": 304,
+      "output_chars": 2560,
+      "output_words": 332,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "creativity": {
@@ -64,16 +66,16 @@
       "passed": 3,
       "total": 4,
       "checks": {
-        "multiple_ideas": true,
+        "multiple_ideas": false,
         "tradeoffs": true,
-        "original_combination": false,
+        "original_combination": true,
         "practicality": true
       },
       "missing": [
-        "original_combination"
+        "multiple_ideas"
       ],
-      "output_chars": 4437,
-      "output_words": 577,
+      "output_chars": 3583,
+      "output_words": 496,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "learning": {
@@ -83,16 +85,16 @@
       "passed": 3,
       "total": 4,
       "checks": {
-        "identified_gap": true,
+        "identified_gap": false,
         "measurable_metric": true,
         "evaluation_test": true,
-        "improvement": false
+        "improvement": true
       },
       "missing": [
-        "improvement"
+        "identified_gap"
       ],
-      "output_chars": 3794,
-      "output_words": 464,
+      "output_chars": 3280,
+      "output_words": 421,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     }
   }

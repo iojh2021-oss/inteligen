@@ -1,66 +1,67 @@
 {
   "schema_version": 1,
-  "cycles_total": 72,
-  "cycles_complete": 70,
+  "cycles_total": 73,
+  "cycles_complete": 71,
   "cycles_partial": 2,
   "cycles_failed": 0,
   "cadence_hours": 2,
-  "last_run_at": "2026-12-06T22:02:24.968445+00:00",
-  "last_complete_at": "2026-12-06T22:02:24.968445+00:00",
-  "last_request_id": "d1ac660a312b",
+  "last_run_at": "2026-12-07T03:34:49.209597+00:00",
+  "last_complete_at": "2026-12-07T03:34:49.209597+00:00",
+  "last_request_id": "3c390e398fa9",
   "last_error": null,
   "per_world": {
     "knowledge": {
-      "runs": 72,
-      "ok": 72,
+      "runs": 73,
+      "ok": 73,
       "fail": 0,
-      "last_ok_at": "2026-12-06T22:02:24.968445+00:00",
-      "last_score": 25,
+      "last_ok_at": "2026-12-07T03:34:49.209597+00:00",
+      "last_score": 75,
       "best_score": 100,
       "last_missing": [
-        "concepts",
-        "uncertainty",
-        "evidence_limits"
+        "uncertainty"
       ]
     },
     "reasoning": {
-      "runs": 72,
-      "ok": 70,
+      "runs": 73,
+      "ok": 71,
       "fail": 2,
-      "last_ok_at": "2026-12-06T22:02:24.968445+00:00",
+      "last_ok_at": "2026-12-07T03:34:49.209597+00:00",
       "last_score": 100,
       "best_score": 100,
       "last_missing": []
     },
     "science": {
-      "runs": 72,
-      "ok": 72,
+      "runs": 73,
+      "ok": 73,
       "fail": 0,
-      "last_ok_at": "2026-12-06T22:02:24.968445+00:00",
-      "last_score": 100,
-      "best_score": 100,
-      "last_missing": []
-    },
-    "creativity": {
-      "runs": 72,
-      "ok": 72,
-      "fail": 0,
-      "last_ok_at": "2026-12-06T22:02:24.968445+00:00",
+      "last_ok_at": "2026-12-07T03:34:49.209597+00:00",
       "last_score": 75,
       "best_score": 100,
       "last_missing": [
-        "multiple_ideas"
+        "hypothesis"
+      ]
+    },
+    "creativity": {
+      "runs": 73,
+      "ok": 73,
+      "fail": 0,
+      "last_ok_at": "2026-12-07T03:34:49.209597+00:00",
+      "last_score": 75,
+      "best_score": 100,
+      "last_missing": [
+        "original_combination"
       ]
     },
     "learning": {
-      "runs": 72,
-      "ok": 72,
+      "runs": 73,
+      "ok": 73,
       "fail": 0,
-      "last_ok_at": "2026-12-06T22:02:24.968445+00:00",
-      "last_score": 75,
+      "last_ok_at": "2026-12-07T03:34:49.209597+00:00",
+      "last_score": 50,
       "best_score": 100,
       "last_missing": [
-        "identified_gap"
+        "identified_gap",
+        "improvement"
       ]
     }
   }

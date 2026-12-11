@@ -2802,5 +2802,34 @@
     "missing": []
    }
   }
+ },
+ {
+  "timestamp": "2026-12-11T06:00:53.100796+00:00",
+  "request_id": "659b036fe22b",
+  "config_version": 1,
+  "model": "qwen3:1.7b",
+  "overall_score": 100,
+  "worlds": {
+   "knowledge": {
+    "score": 100,
+    "missing": []
+   },
+   "reasoning": {
+    "score": 100,
+    "missing": []
+   },
+   "science": {
+    "score": 100,
+    "missing": []
+   },
+   "creativity": {
+    "score": 100,
+    "missing": []
+   },
+   "learning": {
+    "score": 100,
+    "missing": []
+   }
+  }
  }
 ]

@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-12T15:05:11.245230+00:00",
+  "updated_at": "2026-12-13T06:39:59.875439+00:00",
   "worlds": {
     "creativity": {
-      "runs": 84,
+      "runs": 85,
       "success_rate": 1.0,
-      "avg_latency_ms": 394297,
-      "avg_output_chars": 3564
+      "avg_latency_ms": 394682,
+      "avg_output_chars": 3558
     },
     "knowledge": {
-      "runs": 84,
+      "runs": 85,
       "success_rate": 1.0,
-      "avg_latency_ms": 92780,
-      "avg_output_chars": 3000
+      "avg_latency_ms": 92587,
+      "avg_output_chars": 2991
     },
     "learning": {
-      "runs": 84,
+      "runs": 85,
       "success_rate": 1.0,
-      "avg_latency_ms": 203615,
-      "avg_output_chars": 4355
+      "avg_latency_ms": 204211,
+      "avg_output_chars": 4352
     },
     "reasoning": {
-      "runs": 84,
+      "runs": 85,
       "success_rate": 0.976,
-      "avg_latency_ms": 205309,
-      "avg_output_chars": 3436
+      "avg_latency_ms": 205224,
+      "avg_output_chars": 3442
     },
     "science": {
-      "runs": 84,
+      "runs": 85,
       "success_rate": 1.0,
-      "avg_latency_ms": 293091,
-      "avg_output_chars": 3171
+      "avg_latency_ms": 293623,
+      "avg_output_chars": 3185
     }
   },
-  "memory_items": 512,
+  "memory_items": 518,
   "memory": {
-    "total": 512,
+    "total": 518,
     "by_world": {
-      "central": 88,
-      "creativity": 84,
-      "knowledge": 84,
-      "learning": 88,
-      "reasoning": 84,
-      "science": 84
+      "central": 89,
+      "creativity": 85,
+      "knowledge": 85,
+      "learning": 89,
+      "reasoning": 85,
+      "science": 85
     },
     "by_kind": {
       "decision": 4,
-      "experience": 502,
+      "experience": 508,
       "experiment": 4,
       "failure": 2
     }
@@ -53,7 +53,7 @@
   "config_version": 1,
   "evaluation": {
     "rubric_version": 1,
-    "overall_score": 70,
+    "overall_score": 90,
     "evaluated_worlds": 5,
     "scope": "deterministic text-coverage signals; human review still required"
   },

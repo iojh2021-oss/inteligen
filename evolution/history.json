@@ -3118,5 +3118,37 @@
     "missing": []
    }
   }
+ },
+ {
+  "timestamp": "2026-12-17T00:14:18.401102+00:00",
+  "request_id": "29c30adb1b6c",
+  "config_version": 1,
+  "model": "qwen3:1.7b",
+  "overall_score": 90,
+  "worlds": {
+   "knowledge": {
+    "score": 50,
+    "missing": [
+     "concepts",
+     "evidence_limits"
+    ]
+   },
+   "reasoning": {
+    "score": 100,
+    "missing": []
+   },
+   "science": {
+    "score": 100,
+    "missing": []
+   },
+   "creativity": {
+    "score": 100,
+    "missing": []
+   },
+   "learning": {
+    "score": 100,
+    "missing": []
+   }
+  }
  }
 ]

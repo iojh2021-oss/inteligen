@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-17T19:08:01.857365+00:00",
+  "updated_at": "2026-12-17T23:55:44.922373+00:00",
   "worlds": {
     "creativity": {
-      "runs": 94,
+      "runs": 95,
       "success_rate": 1.0,
-      "avg_latency_ms": 392587,
-      "avg_output_chars": 3589
+      "avg_latency_ms": 394439,
+      "avg_output_chars": 3597
     },
     "knowledge": {
-      "runs": 94,
+      "runs": 95,
       "success_rate": 1.0,
-      "avg_latency_ms": 91807,
-      "avg_output_chars": 2984
+      "avg_latency_ms": 92122,
+      "avg_output_chars": 2992
     },
     "learning": {
-      "runs": 94,
+      "runs": 95,
       "success_rate": 1.0,
-      "avg_latency_ms": 203790,
-      "avg_output_chars": 4377
+      "avg_latency_ms": 204804,
+      "avg_output_chars": 4390
     },
     "reasoning": {
-      "runs": 94,
+      "runs": 95,
       "success_rate": 0.979,
-      "avg_latency_ms": 204536,
-      "avg_output_chars": 3471
+      "avg_latency_ms": 205563,
+      "avg_output_chars": 3490
     },
     "science": {
-      "runs": 94,
+      "runs": 95,
       "success_rate": 1.0,
-      "avg_latency_ms": 292482,
-      "avg_output_chars": 3180
+      "avg_latency_ms": 293780,
+      "avg_output_chars": 3176
     }
   },
-  "memory_items": 574,
+  "memory_items": 580,
   "memory": {
-    "total": 574,
+    "total": 580,
     "by_world": {
-      "central": 99,
-      "creativity": 94,
-      "knowledge": 94,
-      "learning": 99,
-      "reasoning": 94,
-      "science": 94
+      "central": 100,
+      "creativity": 95,
+      "knowledge": 95,
+      "learning": 100,
+      "reasoning": 95,
+      "science": 95
     },
     "by_kind": {
       "decision": 5,
-      "experience": 562,
+      "experience": 568,
       "experiment": 5,
       "failure": 2
     }
@@ -53,7 +53,7 @@
   "config_version": 1,
   "evaluation": {
     "rubric_version": 1,
-    "overall_score": 85,
+    "overall_score": 95,
     "evaluated_worlds": 5,
     "scope": "deterministic text-coverage signals; human review still required"
   },

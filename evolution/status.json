@@ -1,70 +1,68 @@
 {
   "schema_version": 1,
-  "cycles_total": 95,
-  "cycles_complete": 93,
+  "cycles_total": 96,
+  "cycles_complete": 94,
   "cycles_partial": 2,
   "cycles_failed": 0,
   "cadence_hours": 2,
-  "last_run_at": "2026-12-18T12:50:43.183164+00:00",
-  "last_complete_at": "2026-12-18T12:50:43.183164+00:00",
-  "last_request_id": "54064c872ac3",
+  "last_run_at": "2026-12-18T19:08:00.565048+00:00",
+  "last_complete_at": "2026-12-18T19:08:00.565048+00:00",
+  "last_request_id": "18e8477d7702",
   "last_error": null,
   "per_world": {
     "knowledge": {
-      "runs": 95,
-      "ok": 95,
+      "runs": 96,
+      "ok": 96,
       "fail": 0,
-      "last_ok_at": "2026-12-18T12:50:43.183164+00:00",
+      "last_ok_at": "2026-12-18T19:08:00.565048+00:00",
       "last_score": 75,
       "best_score": 100,
       "last_missing": [
-        "concepts"
+        "evidence_limits"
       ]
     },
     "reasoning": {
-      "runs": 95,
-      "ok": 93,
+      "runs": 96,
+      "ok": 94,
       "fail": 2,
-      "last_ok_at": "2026-12-18T12:50:43.183164+00:00",
+      "last_ok_at": "2026-12-18T19:08:00.565048+00:00",
       "last_score": 75,
       "best_score": 100,
       "last_missing": [
-        "countercheck"
+        "ordered_steps"
       ]
     },
     "science": {
-      "runs": 95,
-      "ok": 95,
+      "runs": 96,
+      "ok": 96,
       "fail": 0,
-      "last_ok_at": "2026-12-18T12:50:43.183164+00:00",
-      "last_score": 50,
+      "last_ok_at": "2026-12-18T19:08:00.565048+00:00",
+      "last_score": 75,
       "best_score": 100,
       "last_missing": [
-        "hypothesis",
         "prediction"
       ]
     },
     "creativity": {
-      "runs": 95,
-      "ok": 95,
+      "runs": 96,
+      "ok": 96,
       "fail": 0,
-      "last_ok_at": "2026-12-18T12:50:43.183164+00:00",
-      "last_score": 75,
+      "last_ok_at": "2026-12-18T19:08:00.565048+00:00",
+      "last_score": 50,
       "best_score": 100,
       "last_missing": [
+        "multiple_ideas",
         "original_combination"
       ]
     },
     "learning": {
-      "runs": 95,
-      "ok": 95,
+      "runs": 96,
+      "ok": 96,
       "fail": 0,
-      "last_ok_at": "2026-12-18T12:50:43.183164+00:00",
-      "last_score": 75,
+      "last_ok_at": "2026-12-18T19:08:00.565048+00:00",
+      "last_score": 100,
       "best_score": 100,
-      "last_missing": [
-        "improvement"
-      ]
+      "last_missing": []
     }
   }
 }

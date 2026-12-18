@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-18T05:26:27.651348+00:00",
+  "updated_at": "2026-12-18T12:50:43.183164+00:00",
   "worlds": {
     "creativity": {
-      "runs": 96,
+      "runs": 97,
       "success_rate": 1.0,
-      "avg_latency_ms": 393383,
-      "avg_output_chars": 3584
+      "avg_latency_ms": 392724,
+      "avg_output_chars": 3585
     },
     "knowledge": {
-      "runs": 96,
+      "runs": 97,
       "success_rate": 1.0,
-      "avg_latency_ms": 91845,
-      "avg_output_chars": 2983
+      "avg_latency_ms": 91625,
+      "avg_output_chars": 2978
     },
     "learning": {
-      "runs": 96,
+      "runs": 97,
       "success_rate": 1.0,
-      "avg_latency_ms": 204339,
+      "avg_latency_ms": 204271,
       "avg_output_chars": 4381
     },
     "reasoning": {
-      "runs": 96,
+      "runs": 97,
       "success_rate": 0.979,
-      "avg_latency_ms": 204866,
-      "avg_output_chars": 3488
+      "avg_latency_ms": 204509,
+      "avg_output_chars": 3498
     },
     "science": {
-      "runs": 96,
+      "runs": 97,
       "success_rate": 1.0,
-      "avg_latency_ms": 292972,
-      "avg_output_chars": 3177
+      "avg_latency_ms": 292453,
+      "avg_output_chars": 3170
     }
   },
-  "memory_items": 586,
+  "memory_items": 592,
   "memory": {
-    "total": 586,
+    "total": 592,
     "by_world": {
-      "central": 101,
-      "creativity": 96,
-      "knowledge": 96,
-      "learning": 101,
-      "reasoning": 96,
-      "science": 96
+      "central": 102,
+      "creativity": 97,
+      "knowledge": 97,
+      "learning": 102,
+      "reasoning": 97,
+      "science": 97
     },
     "by_kind": {
       "decision": 5,
-      "experience": 574,
+      "experience": 580,
       "experiment": 5,
       "failure": 2
     }
@@ -53,7 +53,7 @@
   "config_version": 1,
   "evaluation": {
     "rubric_version": 1,
-    "overall_score": 90,
+    "overall_score": 70,
     "evaluated_worlds": 5,
     "scope": "deterministic text-coverage signals; human review still required"
   },

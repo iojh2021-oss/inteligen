@@ -7,20 +7,18 @@
     "knowledge": {
       "status": "evaluated",
       "world": "knowledge",
-      "score": 75,
-      "passed": 3,
+      "score": 100,
+      "passed": 4,
       "total": 4,
       "checks": {
-        "concepts": false,
+        "concepts": true,
         "fact_vs_assumption": true,
         "uncertainty": true,
         "evidence_limits": true
       },
-      "missing": [
-        "concepts"
-      ],
-      "output_chars": 2182,
-      "output_words": 268,
+      "missing": [],
+      "output_chars": 2390,
+      "output_words": 309,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "reasoning": {
@@ -36,8 +34,8 @@
         "conclusion": true
       },
       "missing": [],
-      "output_chars": 2848,
-      "output_words": 363,
+      "output_chars": 2803,
+      "output_words": 354,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "science": {
@@ -53,25 +51,27 @@
         "limitations": true
       },
       "missing": [],
-      "output_chars": 2962,
-      "output_words": 374,
+      "output_chars": 3537,
+      "output_words": 463,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "creativity": {
       "status": "evaluated",
       "world": "creativity",
-      "score": 100,
-      "passed": 4,
+      "score": 75,
+      "passed": 3,
       "total": 4,
       "checks": {
         "multiple_ideas": true,
         "tradeoffs": true,
-        "original_combination": true,
+        "original_combination": false,
         "practicality": true
       },
-      "missing": [],
-      "output_chars": 4468,
-      "output_words": 577,
+      "missing": [
+        "original_combination"
+      ],
+      "output_chars": 3563,
+      "output_words": 443,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "learning": {
@@ -87,8 +87,8 @@
         "improvement": true
       },
       "missing": [],
-      "output_chars": 4168,
-      "output_words": 539,
+      "output_chars": 4397,
+      "output_words": 550,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     }
   }

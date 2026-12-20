@@ -1,0 +1,180 @@
+{
+  "id": "p-20261220T111356",
+  "created_at": "2026-12-20T11:13:56.413845+00:00",
+  "status": "inconclusive",
+  "base_version": 1,
+  "model": "qwen3:1.7b",
+  "changes": [
+    {
+      "world": "creativity",
+      "criterion": "multiple_ideas",
+      "instruction": "Offer at least three distinct ideas or options.",
+      "missed_in": "3/5 recent cycles"
+    }
+  ],
+  "candidate_additions": {
+    "creativity": "- Offer at least three distinct ideas or options."
+  },
+  "benchmark_questions": [
+    "A small town wants to cut its water use by 20 percent within one year without banning anything. What should it do and how would it know it worked?",
+    "Why do some students remember a lesson for years while others forget it in a week? Suggest what a teacher could change."
+  ],
+  "rubric_version": 1,
+  "repeats": 2,
+  "conditions": {
+    "model": "qwen3:1.7b",
+    "memory": "disabled in lab",
+    "runs_per_version": 4
+  },
+  "baseline_runs": [
+    {
+      "scores": {
+        "knowledge": 50,
+        "reasoning": 50,
+        "science": 100,
+        "creativity": 75,
+        "learning": 100
+      },
+      "errors": {}
+    },
+    {
+      "scores": {
+        "knowledge": 75,
+        "reasoning": 75,
+        "science": 100,
+        "creativity": 75,
+        "learning": 100
+      },
+      "errors": {}
+    },
+    {
+      "scores": {
+        "knowledge": 75,
+        "reasoning": 75,
+        "science": 100,
+        "creativity": 100,
+        "learning": 100
+      },
+      "errors": {}
+    },
+    {
+      "scores": {
+        "knowledge": 100,
+        "reasoning": 25,
+        "science": 100,
+        "creativity": 100,
+        "learning": 100
+      },
+      "errors": {}
+    }
+  ],
+  "candidate_runs": [
+    {
+      "scores": {
+        "knowledge": 75,
+        "reasoning": 75,
+        "science": 100,
+        "creativity": 100,
+        "learning": 100
+      },
+      "errors": {}
+    },
+    {
+      "scores": {
+        "knowledge": 75,
+        "reasoning": 75,
+        "science": 75,
+        "creativity": 75,
+        "learning": 100
+      },
+      "errors": {}
+    },
+    {
+      "scores": {
+        "knowledge": 75,
+        "reasoning": 75,
+        "science": 100,
+        "creativity": 100,
+        "learning": 100
+      },
+      "errors": {}
+    },
+    {
+      "scores": {
+        "knowledge": 100,
+        "reasoning": 50,
+        "science": 100,
+        "creativity": 75,
+        "learning": 100
+      },
+      "errors": {}
+    }
+  ],
+  "comparison": {
+    "verdict": "inconclusive",
+    "reason": "mean change 2.5 points is within the noise band",
+    "paired_scores": 20,
+    "baseline_mean": 83.8,
+    "candidate_mean": 86.2,
+    "mean_gain": 2.5,
+    "per_world_gain": {
+      "knowledge": 6.2,
+      "reasoning": 12.5,
+      "science": -6.2,
+      "creativity": 0.0,
+      "learning": 0.0
+    },
+    "unavailable": {
+      "baseline": 0,
+      "candidate": 0
+    },
+    "thresholds": {
+      "min_gain": 10.0,
+      "min_paired": 4,
+      "max_world_regression": -10.0
+    }
+  },
+  "samples": [
+    {
+      "question": "A small town wants to cut its water use by 20 percent within one year without banning anything. What should it do and how would it know it worked?",
+      "excerpts": {
+        "knowledge": "To cut water use by 20% in a small town within one year without banning anything, the town should focus on **non-invasive, sustainable strategies** that prioritize **efficiency, education, and community engagement**. Here’s a structured approach:\n\n---\n\n### **Key Strategies**  \n1. **Water Efficiency Measures**  \n   - **Install low-flow fixtures** (e.g., toilets, faucets) and **repair leaks** to reduce consumption.  \n   - **Promote drought-resistant landscaping** and **rainwater harvesting** systems for gardens or irrigation.  \n   - **Encourage water-saving appliances** (e.g., efficient washing ",
+        "reasoning": "To cut water use by 20% in a small town within one year without banning anything, the town should adopt a combination of **strategic conservation measures** and **monitoring systems**. Here’s a step-by-step plan and verification method:\n\n---\n\n### **Steps to Achieve 20% Reduction**\n1. **Educate and Engage the Community**  \n   - Launch a public awareness campaign (e.g., workshops, social media, local media) to promote water conservation.  \n   - Highlight the benefits (e.g., cost savings, environmental impact) and incentivize behavior change (e.g., rebates for water-efficient appliances).  \n\n2. *",
+        "science": "### Hypotheses and Testable Approaches  \n**Hypothesis 1:** Implementing a water-efficient irrigation system (e.g., drip irrigation) will reduce water use by 15–20% in the town.  \n**Hypothesis 2:** Public awareness campaigns (e.g., posters, workshops) will increase water conservation behaviors by 10–15%.  \n**Hypothesis 3:** Installing smart water meters will enable real-time monitoring and prompt behavioral changes, leading to measurable reductions.  \n\n---\n\n### Proposed Tests and Predictions  \n1. **Test 1:** Compare water usage in the town before and after implementing drip irrigation systems i",
+        "creativity": "### **Three Practical Approaches**  \n1. **Implement Water-Efficient Technologies and Monitor Usage**  \n   - **Action**: Install low-flow fixtures, smart irrigation systems, and water recycling facilities. Use real-time meters to track consumption.  \n   - **How to Measure Success**: Compare pre- and post-implementation water usage data. Track reductions in consumption over 12 months.  \n   - **Trade-offs**: Initial costs for technology may be high, but long-term savings on utility bills could offset expenses. Over-reliance on technology may limit community engagement.  \n\n2. **Launch Public Aware",
+        "learning": "### **Gaps Identified in Existing Strategies**  \n1. **Resource Limitations**: High-tech solutions (e.g., smart meters, drip irrigation) may be costly or inaccessible to small towns.  \n2. **Community Engagement**: Education campaigns may lack reach or motivation, leading to low participation.  \n3. **Data Accuracy**: Self-reported data (e.g., surveys) may be unreliable, and real-time monitoring may be insufficient.  \n4. **Long-Term Sustainability**: Strategies may not account for maintenance, rebound effects, or seasonal variability.  \n\n---\n\n### **Proposed Reversible Improvements**  \n1. **Resour"
+      }
+    },
+    {
+      "question": "Why do some students remember a lesson for years while others forget it in a week? Suggest what a teacher could change.",
+      "excerpts": {
+        "knowledge": "**Factors Influencing Memory Retention:**  \n1. **Learning Methods:** Active engagement (e.g., discussions, problem-solving) enhances encoding. Passive methods (e.g., lectures) may lead to superficial retention.  \n2. **Context and Relevance:** Information tied to real-world applications or personal interests is more memorable.  \n3. **Cognitive Load:** Complex tasks require more mental resources, but breaking content into smaller chunks improves retention.  \n4. **Emotional and Motivational Factors:** Interest, curiosity, and motivation drive deeper processing. Stress or fatigue impairs memory.  ",
+        "reasoning": "To address why some students retain lessons while others forget, the following steps and suggestions are grounded in educational psychology and pedagogical principles:\n\n### **Key Factors Affecting Memory Retention**  \n1. **Depth of Processing**:  \n   - Students who engage actively (e.g., through discussions, problem-solving, or teaching others) are more likely to encode information deeply.  \n   - **Teacher Change**: Introduce **active learning strategies** (e.g., think-pair-share, role-play, or peer teaching) to foster engagement.  \n\n2. **Teaching Methods**:  \n   - **Multisensory Learning**: C",
+        "science": "To address the question of why some students retain knowledge while others forget, a teacher could implement the following changes:  \n\n1. **Enhance Engagement**: Use interactive methods (e.g., group discussions, role-play, or hands-on experiments) to activate multiple senses and foster active learning.  \n2. **Incorporate Multimodal Learning**: Combine visual aids (e.g., diagrams, videos), auditory materials (e.g., podcasts), and kinesthetic activities (e.g., physical movements) to reinforce memory.  \n3. **Active Recall and Spaced Repetition**: Encourage students to quiz themselves or use flash",
+        "creativity": "### **Three Practical Approaches**  \n1. **Implement Active Learning Strategies**  \n   - **Approach**: Use interactive methods like group discussions, role-plays, or hands-on activities to engage students in the learning process.  \n   - **Trade-offs**: Active learning may require more time and resources (e.g., materials or instructor preparation) but enhances retention by fostering deeper cognitive processing.  \n\n2. **Integrate Spaced Repetition with Technology**  \n   - **Approach**: Use digital tools (e.g., apps, videos) to schedule reviews at increasing intervals (e.g., 1 day, 1 week, 1 month",
+        "learning": "### **Gaps in Previous World Outputs**  \n1. **Individualized Learning**: While the world emphasizes \"differentiated instruction,\" it lacks specific strategies (e.g., adaptive learning tools, student preferences) to address diverse needs.  \n2. **Technology Integration**: Suggestions like \"spaced repetition\" and \"interactive apps\" are general, without concrete examples (e.g., specific tools, lesson plans).  \n3. **Environmental Factors**: The role of external factors (e.g., sleep, distractions, classroom culture) is not fully explored.  \n4. **Measurable Outcomes**: Lack of quantifiable metrics (e"
+      }
+    },
+    {
+      "question": "A small town wants to cut its water use by 20 percent within one year without banning anything. What should it do and how would it know it worked?",
+      "excerpts": {
+        "knowledge": "To cut water use by 20% in a year without banning anything, the town should prioritize **behavioral changes, technological upgrades, and systemic efficiency**. Here’s a structured approach:\n\n### **Strategies to Achieve the Goal**  \n1. **Promote Water Efficiency**:  \n   - Install low-flow fixtures (e.g., toilets, showerheads) and smart meters to monitor usage.  \n   - Encourage households to adopt water-saving practices (e.g., fixing leaks, using drought-resistant landscaping).  \n   - Offer incentives (e.g., rebates) for installing water-efficient appliances.  \n\n2. **Public Awareness Campaigns**",
+        "reasoning": "To address the town's goal of reducing water use by 20% within one year without banning anything, the following steps should be taken, along with a method to verify success:\n\n---\n\n### **Steps to Achieve the Goal**\n1. **Set a Baseline**:  \n   - Measure current water usage (e.g., via smart meters, historical data, or audits) to establish a baseline.  \n   - Identify key areas for reduction (e.g., irrigation, industrial processes, household use).\n\n2. **Implement Water-Saving Strategies**:  \n   - **Technological Solutions**: Install low-flow fixtures, smart irrigation systems, or water recycling fa",
+        "science": "To address the town's goal of reducing water use by 20% within one year without banning anything, the following hypotheses and tests can be proposed:  \n\n### **Hypotheses**  \n1. **Efficient Irrigation Systems**: Implementing drip irrigation or smart sprinklers will reduce water waste.  \n2. **Leak Repair**: Fixing leaks in water distribution networks will minimize losses.  \n3. **Public Education**: Educating residents on water-saving practices (e.g., fixing leaks, using low-flow fixtures) will lead to behavioral changes.  \n4. **Rainwater Harvesting**: Installing systems to capture and reuse rain",
+        "creativity": "### **Three Practical Approaches**  \n1. **Implement Water-Saving Technologies with Data Tracking**  \n   - **Action**: Install low-flow fixtures, smart meters, and efficient irrigation systems. Use real-time data to monitor usage patterns.  \n   - **How to Measure Success**: Compare baseline water usage with post-intervention readings. Track metrics like leak detection or appliance efficiency.  \n   - **Trade-offs**: High initial costs for technology, but long-term savings and measurable results. Risk of technical glitches if not properly maintained.  \n\n2. **Launch a Public Awareness Campaign wit",
+        "learning": "### **Gaps in Existing Strategies**  \n1. **Measurement Accuracy**: Reliance on self-reported data (e.g., surveys) may underestimate water use due to underreporting or bias.  \n2. **Behavioral Resistance**: Even with education, compliance varies by demographics, and long-term sustainability depends on cultural or economic factors.  \n3. **Verification Mechanisms**: Lack of standardized tools (e.g., IoT sensors) to confirm 20% reduction without external factors (e.g., droughts, climate shifts).  \n\n---\n\n### **Proposed Measurable Evaluation Tests**  \n1. **Baseline vs. Post-Intervention Water Usage**"
+      }
+    },
+    {
+      "question": "Why do some students remember a lesson for years while others forget it in a week? Suggest what a teacher could change.",
+      "excerpts": {
+        "knowledge": "**Reasons for Varying Retention:**  \n1. **Depth of Processing**: Students who engage in active recall, elaborative rehearsal, or meaningful connections to prior knowledge are more likely to retain information (e.g., using mnemonics, linking concepts to real-world contexts).  \n2. **Learning Methods**: Techniques like spaced repetition, interleaving (mixing different topics), or multisensory approaches (e.g., visual, auditory, kinesthetic) enhance retention.  \n3. **Attention and Engagement**: Passive lectures or fragmented content may lead to short-term memory, while interactive activities (e.g.",
+        "reasoning": "To address why some students retain lessons for years while others forget them in a week, we must consider both **external factors** (e.g., teaching methods, environment) and **internal factors** (e.g., individual differences, motivation). Here’s a structured breakdown:\n\n---\n\n### **Key Reasons for Varying Retention**\n1. **Active Engagement**:  \n   - Students who **participate in discussions, experiments, or hands-on activities** (e.g., role-playing, problem-solving) are more likely to **encode information deeply** (e.g., through **spatial memory** or **semantic memory**).  \n   - **Example**: A",
+        "science": "To address the question of why some students retain lessons for years while others forget quickly, a teacher could implement the following hypotheses and tests:  \n\n### **Hypotheses**  \n1. **Spaced Repetition**: Students who review material at intervals (e.g., daily, weekly) retain information longer than those who cram.  \n2. **Active Engagement**: Students who actively participate (e.g., through discussions, experiments, or problem-solving) demonstrate better memory retention.  \n3. **Multisensory Learning**: Combining visual, auditory, and kinesthetic elements (e.g., diagrams, videos, hands-on",
+        "creativity": "### **Three Practical Approaches**  \n1. **Implement Active Learning Strategies**  \n   - **What the Teacher Can Do**: Use group discussions, problem-solving tasks, or role-playing to engage students in applying concepts. For example, teaching a history lesson through a mock debate or a science experiment.  \n   - **Trade-Offs**: Requires time and resources for preparation, but fosters deeper understanding and retention. Students may struggle with abstract concepts if not directly involved.  \n\n2. **Integrate Technology-Enhanced Learning**  \n   - **What the Teacher Can Do**: Use interactive apps, ",
+        "learning": "### **Key Gaps Identified**  \n1. **Cultural and Contextual Factors**: The KNOWLEDGE WORLD highlights environmental factors (e.g., classroom dynamics, resource availability) but does not address cultural or socioeconomic influences (e.g., access to technology, prior knowledge).  \n2. **Individualized Learning Needs**: While the SCIENCE WORLD mentions individualized strategies, the creativity world’s approaches (e.g., active learning, tech use) may not account for students with atypical learning preferences (e.g., learning disabilities, non-traditional preferences).  \n3. **Measurement of Retentio"
+      }
+    }
+  ],
+  "caveat": "Rubric coverage only. Read the samples before approving."
+}

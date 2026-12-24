@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-23T19:12:18.031959+00:00",
+  "updated_at": "2026-12-24T00:35:35.338862+00:00",
   "worlds": {
     "creativity": {
-      "runs": 117,
+      "runs": 118,
       "success_rate": 1.0,
-      "avg_latency_ms": 396650,
-      "avg_output_chars": 3622
+      "avg_latency_ms": 397545,
+      "avg_output_chars": 3626
     },
     "knowledge": {
-      "runs": 117,
+      "runs": 118,
       "success_rate": 1.0,
-      "avg_latency_ms": 92438,
+      "avg_latency_ms": 92735,
       "avg_output_chars": 2954
     },
     "learning": {
-      "runs": 117,
+      "runs": 118,
       "success_rate": 1.0,
-      "avg_latency_ms": 206285,
-      "avg_output_chars": 4301
+      "avg_latency_ms": 206893,
+      "avg_output_chars": 4304
     },
     "reasoning": {
-      "runs": 117,
+      "runs": 118,
       "success_rate": 0.983,
-      "avg_latency_ms": 204922,
-      "avg_output_chars": 3503
+      "avg_latency_ms": 205382,
+      "avg_output_chars": 3502
     },
     "science": {
-      "runs": 117,
+      "runs": 118,
       "success_rate": 1.0,
-      "avg_latency_ms": 294415,
-      "avg_output_chars": 3180
+      "avg_latency_ms": 295109,
+      "avg_output_chars": 3182
     }
   },
-  "memory_items": 714,
+  "memory_items": 720,
   "memory": {
-    "total": 714,
+    "total": 720,
     "by_world": {
-      "central": 123,
-      "creativity": 117,
-      "knowledge": 117,
-      "learning": 123,
-      "reasoning": 117,
-      "science": 117
+      "central": 124,
+      "creativity": 118,
+      "knowledge": 118,
+      "learning": 124,
+      "reasoning": 118,
+      "science": 118
     },
     "by_kind": {
       "decision": 6,
-      "experience": 700,
+      "experience": 706,
       "experiment": 6,
       "failure": 2
     }
@@ -53,7 +53,7 @@
   "config_version": 1,
   "evaluation": {
     "rubric_version": 1,
-    "overall_score": 90,
+    "overall_score": 100,
     "evaluated_worlds": 5,
     "scope": "deterministic text-coverage signals; human review still required"
   },

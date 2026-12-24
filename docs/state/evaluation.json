@@ -1,102 +1,101 @@
 {
   "rubric_version": 1,
   "scope": "deterministic text-coverage signals; human review still required",
-  "overall_score": 65,
+  "overall_score": 70,
   "evaluated_worlds": 5,
   "worlds": {
     "knowledge": {
       "status": "evaluated",
       "world": "knowledge",
-      "score": 100,
-      "passed": 4,
+      "score": 50,
+      "passed": 2,
       "total": 4,
       "checks": {
         "concepts": true,
-        "fact_vs_assumption": true,
+        "fact_vs_assumption": false,
         "uncertainty": true,
-        "evidence_limits": true
+        "evidence_limits": false
       },
-      "missing": [],
-      "output_chars": 2667,
-      "output_words": 297,
+      "missing": [
+        "fact_vs_assumption",
+        "evidence_limits"
+      ],
+      "output_chars": 2932,
+      "output_words": 384,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "reasoning": {
       "status": "evaluated",
       "world": "reasoning",
-      "score": 100,
-      "passed": 4,
+      "score": 50,
+      "passed": 2,
       "total": 4,
       "checks": {
-        "ordered_steps": true,
-        "assumptions": true,
+        "ordered_steps": false,
+        "assumptions": false,
         "countercheck": true,
         "conclusion": true
       },
-      "missing": [],
-      "output_chars": 3737,
-      "output_words": 470,
+      "missing": [
+        "ordered_steps",
+        "assumptions"
+      ],
+      "output_chars": 4002,
+      "output_words": 519,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "science": {
       "status": "evaluated",
       "world": "science",
-      "score": 75,
-      "passed": 3,
+      "score": 100,
+      "passed": 4,
       "total": 4,
       "checks": {
-        "hypothesis": false,
+        "hypothesis": true,
         "prediction": true,
         "test": true,
         "limitations": true
       },
-      "missing": [
-        "hypothesis"
-      ],
-      "output_chars": 4299,
-      "output_words": 499,
+      "missing": [],
+      "output_chars": 3028,
+      "output_words": 384,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "creativity": {
       "status": "evaluated",
       "world": "creativity",
-      "score": 25,
-      "passed": 1,
+      "score": 100,
+      "passed": 4,
       "total": 4,
       "checks": {
-        "multiple_ideas": false,
+        "multiple_ideas": true,
         "tradeoffs": true,
-        "original_combination": false,
-        "practicality": false
+        "original_combination": true,
+        "practicality": true
       },
-      "missing": [
-        "multiple_ideas",
-        "original_combination",
-        "practicality"
-      ],
-      "output_chars": 3798,
-      "output_words": 503,
+      "missing": [],
+      "output_chars": 2776,
+      "output_words": 354,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "learning": {
       "status": "evaluated",
       "world": "learning",
-      "score": 25,
-      "passed": 1,
+      "score": 50,
+      "passed": 2,
       "total": 4,
       "checks": {
         "identified_gap": false,
         "measurable_metric": true,
-        "evaluation_test": false,
+        "evaluation_test": true,
         "improvement": false
       },
       "missing": [
         "identified_gap",
-        "evaluation_test",
         "improvement"
       ],
-      "output_chars": 4291,
-      "output_words": 558,
+      "output_chars": 4105,
+      "output_words": 520,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     }
   }

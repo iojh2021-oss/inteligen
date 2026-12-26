@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-26T06:01:49.148799+00:00",
+  "updated_at": "2026-12-26T13:09:56.961485+00:00",
   "worlds": {
     "creativity": {
-      "runs": 126,
+      "runs": 127,
       "success_rate": 1.0,
-      "avg_latency_ms": 398925,
-      "avg_output_chars": 3625
+      "avg_latency_ms": 398408,
+      "avg_output_chars": 3623
     },
     "knowledge": {
-      "runs": 126,
+      "runs": 127,
       "success_rate": 1.0,
-      "avg_latency_ms": 93816,
-      "avg_output_chars": 2945
+      "avg_latency_ms": 93621,
+      "avg_output_chars": 2939
     },
     "learning": {
-      "runs": 126,
+      "runs": 127,
       "success_rate": 1.0,
-      "avg_latency_ms": 206600,
-      "avg_output_chars": 4302
+      "avg_latency_ms": 206669,
+      "avg_output_chars": 4308
     },
     "reasoning": {
-      "runs": 126,
+      "runs": 127,
       "success_rate": 0.984,
-      "avg_latency_ms": 206629,
+      "avg_latency_ms": 206344,
       "avg_output_chars": 3506
     },
     "science": {
-      "runs": 126,
+      "runs": 127,
       "success_rate": 1.0,
-      "avg_latency_ms": 296738,
-      "avg_output_chars": 3206
+      "avg_latency_ms": 296372,
+      "avg_output_chars": 3205
     }
   },
-  "memory_items": 768,
+  "memory_items": 774,
   "memory": {
-    "total": 768,
+    "total": 774,
     "by_world": {
-      "central": 132,
-      "creativity": 126,
-      "knowledge": 126,
-      "learning": 132,
-      "reasoning": 126,
-      "science": 126
+      "central": 133,
+      "creativity": 127,
+      "knowledge": 127,
+      "learning": 133,
+      "reasoning": 127,
+      "science": 127
     },
     "by_kind": {
       "decision": 6,
-      "experience": 754,
+      "experience": 760,
       "experiment": 6,
       "failure": 2
     }
@@ -53,7 +53,7 @@
   "config_version": 1,
   "evaluation": {
     "rubric_version": 1,
-    "overall_score": 90,
+    "overall_score": 80,
     "evaluated_worlds": 5,
     "scope": "deterministic text-coverage signals; human review still required"
   },

@@ -1,7 +1,7 @@
 {
   "rubric_version": 1,
   "scope": "deterministic text-coverage signals; human review still required",
-  "overall_score": 85,
+  "overall_score": 75,
   "evaluated_worlds": 5,
   "worlds": {
     "knowledge": {
@@ -19,25 +19,27 @@
       "missing": [
         "concepts"
       ],
-      "output_chars": 2207,
-      "output_words": 278,
+      "output_chars": 3076,
+      "output_words": 433,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "reasoning": {
       "status": "evaluated",
       "world": "reasoning",
-      "score": 100,
-      "passed": 4,
+      "score": 75,
+      "passed": 3,
       "total": 4,
       "checks": {
         "ordered_steps": true,
-        "assumptions": true,
+        "assumptions": false,
         "countercheck": true,
         "conclusion": true
       },
-      "missing": [],
-      "output_chars": 3089,
-      "output_words": 392,
+      "missing": [
+        "assumptions"
+      ],
+      "output_chars": 4497,
+      "output_words": 617,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "science": {
@@ -53,8 +55,8 @@
         "limitations": true
       },
       "missing": [],
-      "output_chars": 2776,
-      "output_words": 361,
+      "output_chars": 2652,
+      "output_words": 354,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "creativity": {
@@ -73,25 +75,27 @@
         "multiple_ideas",
         "original_combination"
       ],
-      "output_chars": 3401,
-      "output_words": 419,
+      "output_chars": 4097,
+      "output_words": 552,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     },
     "learning": {
       "status": "evaluated",
       "world": "learning",
-      "score": 100,
-      "passed": 4,
+      "score": 75,
+      "passed": 3,
       "total": 4,
       "checks": {
-        "identified_gap": true,
+        "identified_gap": false,
         "measurable_metric": true,
         "evaluation_test": true,
         "improvement": true
       },
-      "missing": [],
-      "output_chars": 3767,
-      "output_words": 473,
+      "missing": [
+        "identified_gap"
+      ],
+      "output_chars": 5657,
+      "output_words": 727,
       "interpretation": "textual rubric coverage only; not truth, correctness, intelligence, or learning"
     }
   }

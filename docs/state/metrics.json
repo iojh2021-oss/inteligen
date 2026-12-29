@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-29T12:49:36.280524+00:00",
+  "updated_at": "2026-12-29T21:23:05.090216+00:00",
   "worlds": {
     "creativity": {
-      "runs": 137,
+      "runs": 138,
       "success_rate": 1.0,
-      "avg_latency_ms": 397740,
-      "avg_output_chars": 3656
+      "avg_latency_ms": 397423,
+      "avg_output_chars": 3659
     },
     "knowledge": {
-      "runs": 137,
+      "runs": 138,
       "success_rate": 1.0,
-      "avg_latency_ms": 93922,
-      "avg_output_chars": 2945
+      "avg_latency_ms": 93968,
+      "avg_output_chars": 2952
     },
     "learning": {
-      "runs": 137,
+      "runs": 138,
       "success_rate": 1.0,
-      "avg_latency_ms": 206678,
-      "avg_output_chars": 4306
+      "avg_latency_ms": 206272,
+      "avg_output_chars": 4304
     },
     "reasoning": {
-      "runs": 137,
-      "success_rate": 0.985,
-      "avg_latency_ms": 205843,
-      "avg_output_chars": 3516
+      "runs": 138,
+      "success_rate": 0.986,
+      "avg_latency_ms": 205606,
+      "avg_output_chars": 3511
     },
     "science": {
-      "runs": 137,
+      "runs": 138,
       "success_rate": 1.0,
-      "avg_latency_ms": 295004,
-      "avg_output_chars": 3191
+      "avg_latency_ms": 294697,
+      "avg_output_chars": 3189
     }
   },
-  "memory_items": 836,
+  "memory_items": 842,
   "memory": {
-    "total": 836,
+    "total": 842,
     "by_world": {
-      "central": 144,
-      "creativity": 137,
-      "knowledge": 137,
-      "learning": 144,
-      "reasoning": 137,
-      "science": 137
+      "central": 145,
+      "creativity": 138,
+      "knowledge": 138,
+      "learning": 145,
+      "reasoning": 138,
+      "science": 138
     },
     "by_kind": {
       "decision": 7,
-      "experience": 820,
+      "experience": 826,
       "experiment": 7,
       "failure": 2
     }
@@ -53,7 +53,7 @@
   "config_version": 1,
   "evaluation": {
     "rubric_version": 1,
-    "overall_score": 60,
+    "overall_score": 75,
     "evaluated_worlds": 5,
     "scope": "deterministic text-coverage signals; human review still required"
   },

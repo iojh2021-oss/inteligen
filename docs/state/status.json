@@ -1,61 +1,72 @@
 {
   "schema_version": 1,
-  "cycles_total": 134,
-  "cycles_complete": 132,
+  "cycles_total": 135,
+  "cycles_complete": 133,
   "cycles_partial": 2,
   "cycles_failed": 0,
   "cadence_hours": 2,
-  "last_run_at": "2026-12-29T03:11:23.207931+00:00",
-  "last_complete_at": "2026-12-29T03:11:23.207931+00:00",
-  "last_request_id": "a10188ab0a76",
+  "last_run_at": "2026-12-29T12:49:36.280524+00:00",
+  "last_complete_at": "2026-12-29T12:49:36.280524+00:00",
+  "last_request_id": "47170da5a28b",
   "last_error": null,
   "per_world": {
     "knowledge": {
-      "runs": 134,
-      "ok": 134,
+      "runs": 135,
+      "ok": 135,
       "fail": 0,
-      "last_ok_at": "2026-12-29T03:11:23.207931+00:00",
-      "last_score": 100,
+      "last_ok_at": "2026-12-29T12:49:36.280524+00:00",
+      "last_score": 50,
       "best_score": 100,
-      "last_missing": []
+      "last_missing": [
+        "fact_vs_assumption",
+        "uncertainty"
+      ]
     },
     "reasoning": {
-      "runs": 134,
-      "ok": 132,
+      "runs": 135,
+      "ok": 133,
       "fail": 2,
-      "last_ok_at": "2026-12-29T03:11:23.207931+00:00",
-      "last_score": 100,
-      "best_score": 100,
-      "last_missing": []
-    },
-    "science": {
-      "runs": 134,
-      "ok": 134,
-      "fail": 0,
-      "last_ok_at": "2026-12-29T03:11:23.207931+00:00",
-      "last_score": 100,
-      "best_score": 100,
-      "last_missing": []
-    },
-    "creativity": {
-      "runs": 134,
-      "ok": 134,
-      "fail": 0,
-      "last_ok_at": "2026-12-29T03:11:23.207931+00:00",
+      "last_ok_at": "2026-12-29T12:49:36.280524+00:00",
       "last_score": 75,
       "best_score": 100,
       "last_missing": [
-        "original_combination"
+        "assumptions"
+      ]
+    },
+    "science": {
+      "runs": 135,
+      "ok": 135,
+      "fail": 0,
+      "last_ok_at": "2026-12-29T12:49:36.280524+00:00",
+      "last_score": 75,
+      "best_score": 100,
+      "last_missing": [
+        "hypothesis"
+      ]
+    },
+    "creativity": {
+      "runs": 135,
+      "ok": 135,
+      "fail": 0,
+      "last_ok_at": "2026-12-29T12:49:36.280524+00:00",
+      "last_score": 25,
+      "best_score": 100,
+      "last_missing": [
+        "multiple_ideas",
+        "original_combination",
+        "practicality"
       ]
     },
     "learning": {
-      "runs": 134,
-      "ok": 134,
+      "runs": 135,
+      "ok": 135,
       "fail": 0,
-      "last_ok_at": "2026-12-29T03:11:23.207931+00:00",
-      "last_score": 100,
+      "last_ok_at": "2026-12-29T12:49:36.280524+00:00",
+      "last_score": 75,
       "best_score": 100,
-      "last_missing": []
+      "last_missing": [
+        "evaluation_test"
+      ]
     }
   }
 }

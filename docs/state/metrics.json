@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-31T18:05:49.931366+00:00",
+  "updated_at": "2026-12-31T23:43:20.846561+00:00",
   "worlds": {
     "creativity": {
-      "runs": 144,
+      "runs": 145,
       "success_rate": 1.0,
-      "avg_latency_ms": 397969,
-      "avg_output_chars": 3644
+      "avg_latency_ms": 397103,
+      "avg_output_chars": 3647
     },
     "knowledge": {
-      "runs": 144,
+      "runs": 145,
       "success_rate": 1.0,
-      "avg_latency_ms": 94103,
-      "avg_output_chars": 2957
+      "avg_latency_ms": 93824,
+      "avg_output_chars": 2955
     },
     "learning": {
-      "runs": 144,
+      "runs": 145,
       "success_rate": 1.0,
-      "avg_latency_ms": 206741,
-      "avg_output_chars": 4302
+      "avg_latency_ms": 206567,
+      "avg_output_chars": 4306
     },
     "reasoning": {
-      "runs": 144,
+      "runs": 145,
       "success_rate": 0.986,
-      "avg_latency_ms": 205778,
-      "avg_output_chars": 3511
+      "avg_latency_ms": 205217,
+      "avg_output_chars": 3509
     },
     "science": {
-      "runs": 144,
+      "runs": 145,
       "success_rate": 1.0,
-      "avg_latency_ms": 295369,
-      "avg_output_chars": 3202
+      "avg_latency_ms": 294689,
+      "avg_output_chars": 3203
     }
   },
-  "memory_items": 878,
+  "memory_items": 884,
   "memory": {
-    "total": 878,
+    "total": 884,
     "by_world": {
-      "central": 151,
-      "creativity": 144,
-      "knowledge": 144,
-      "learning": 151,
-      "reasoning": 144,
-      "science": 144
+      "central": 152,
+      "creativity": 145,
+      "knowledge": 145,
+      "learning": 152,
+      "reasoning": 145,
+      "science": 145
     },
     "by_kind": {
       "decision": 7,
-      "experience": 862,
+      "experience": 868,
       "experiment": 7,
       "failure": 2
     }
@@ -53,7 +53,7 @@
   "config_version": 1,
   "evaluation": {
     "rubric_version": 1,
-    "overall_score": 80,
+    "overall_score": 95,
     "evaluated_worlds": 5,
     "scope": "deterministic text-coverage signals; human review still required"
   },

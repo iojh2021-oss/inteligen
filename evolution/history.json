@@ -1,43 +1,5 @@
 [
  {
-  "timestamp": "2026-11-25T00:50:18.132098+00:00",
-  "request_id": "50544f71ee04",
-  "config_version": 1,
-  "model": "qwen3:1.7b",
-  "overall_score": 70,
-  "worlds": {
-   "knowledge": {
-    "score": 100,
-    "missing": []
-   },
-   "reasoning": {
-    "score": 25,
-    "missing": [
-     "ordered_steps",
-     "assumptions",
-     "conclusion"
-    ]
-   },
-   "science": {
-    "score": 100,
-    "missing": []
-   },
-   "creativity": {
-    "score": 50,
-    "missing": [
-     "original_combination",
-     "practicality"
-    ]
-   },
-   "learning": {
-    "score": 75,
-    "missing": [
-     "identified_gap"
-    ]
-   }
-  }
- },
- {
   "timestamp": "2026-11-25T11:32:28.362351+00:00",
   "request_id": "0994035296d3",
   "config_version": 1,
@@ -3479,6 +3441,42 @@
     "score": 75,
     "missing": [
      "multiple_ideas"
+    ]
+   },
+   "learning": {
+    "score": 100,
+    "missing": []
+   }
+  }
+ },
+ {
+  "timestamp": "2027-01-01T23:47:36.875083+00:00",
+  "request_id": "b5f80e396e9f",
+  "config_version": 1,
+  "model": "qwen3:1.7b",
+  "overall_score": 75,
+  "worlds": {
+   "knowledge": {
+    "score": 50,
+    "missing": [
+     "concepts",
+     "evidence_limits"
+    ]
+   },
+   "reasoning": {
+    "score": 100,
+    "missing": []
+   },
+   "science": {
+    "score": 100,
+    "missing": []
+   },
+   "creativity": {
+    "score": 25,
+    "missing": [
+     "multiple_ideas",
+     "original_combination",
+     "practicality"
     ]
    },
    "learning": {
